@@ -1,0 +1,14 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+data/runs
+data/cache
+inputs/uploads
+.DS_Store
+
+# Snimke Instagrama i logo brenda nisu dio javnog repozitorija (prilažu se u paketu)
+inputs/gymbeam-hr/*.png
+inputs/gymbeam-hr/*.jpg

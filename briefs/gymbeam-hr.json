@@ -1,0 +1,45 @@
+{
+  "brand": "GymBeam Hrvatska",
+  "instagram": "https://www.instagram.com/gymbeamhr/",
+  "website": "https://gymbeam.hr/",
+  "market": "Hrvatska",
+  "language": "hrvatski",
+  "products": [
+    { "url": "https://gymbeam.hr/protein-just-whey-gymbeam.html", "note": "Bestseller vlastitog brenda; glavni proizvod za kupovni cilj" },
+    { "url": "https://gymbeam.hr/100-maslac-od-kikirikija-gymbeam.html", "note": "Svakodnevna namirnica, dobra za recepte i edukaciju" },
+    { "url": "https://gymbeam.hr/proteinski-chips-gymbeam.html", "note": "Zdravija grickalica, potencijal za zabavniji sadržaj" }
+  ],
+  "audience": "Rekreativci i ljudi koji treniraju 2–5 puta tjedno u Hrvatskoj, 20–40 godina, žele više proteina u prehrani bez kompliciranja; dio publike tek ulazi u svijet dodataka prehrani i traži jednostavne, provjerene savjete.",
+  "tone": "Izravan, motivirajući i stručan, bez pretjerivanja; obraćanje kao na profilu brenda.",
+  "creativeDirection": "Stvarne situacije iz svakodnevice (kuhinja, teretana, ured), prirodno svjetlo, proizvod jasno vidljiv; narančasta kao naglasak.",
+  "goals": [
+    "Edukativni sadržaj koji se sprema i dijeli (spremanja)",
+    "Više komentara i doseg kroz kratki video",
+    "Interes za kupnju proizvoda vlastitog brenda GymBeam"
+  ],
+  "inspiration": [
+    "Praktični karuseli s jednim savjetom po slajdu",
+    "Kratki reelovi s brzim rezovima i jasnim tekstom na ekranu",
+    "Stvarne situacije iz svakodnevice (kuhinja, teretana, ured) umjesto sterilnih studijskih fotografija"
+  ],
+  "constraints": [
+    "Ne izmišljati cijene, popuste ni svojstva proizvoda",
+    "Bez zdravstvenih tvrdnji koje nisu na stranici proizvoda",
+    "Logo, pakiranje i etiketa moraju biti točni"
+  ],
+  "formats": ["carousel", "single", "reel"],
+  "allowedDomains": [],
+  "assets": {
+    "logo": "inputs/gymbeam-hr/logo.png",
+    "instagramScreenshots": [
+      "inputs/gymbeam-hr/instagram-01.png",
+      "inputs/gymbeam-hr/instagram-02.png",
+      "inputs/gymbeam-hr/instagram-03.png",
+      "inputs/gymbeam-hr/instagram-04.png",
+      "inputs/gymbeam-hr/instagram-05.png",
+      "inputs/gymbeam-hr/instagram-06.png"
+    ],
+    "references": []
+  },
+  "brandOverrides": {}
+}
