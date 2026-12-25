@@ -1,5 +1,7 @@
 # Recept Studio — od Instagram brenda do tri gotove objave
 
+[![CI](https://github.com/milan-stanojevic-rs/gymbeam-recept/actions/workflows/ci.yml/badge.svg)](https://github.com/milan-stanojevic-rs/gymbeam-recept/actions/workflows/ci.yml)
+
 Web aplikacija i CLI koji iz kratkog brifa analiziraju brend, planiraju tri Instagram objave, izrađuju ih (karusel, slika, reel), provjeravaju kvalitetu i slažu paket za predaju. Svaka faza sprema svoj rezultat, pa se rad može nastaviti od bilo koje spremljene faze.
 
 **Demonstracija:** GymBeam Hrvatska — [@gymbeamhr](https://www.instagram.com/gymbeamhr/), [gymbeam.hr](https://gymbeam.hr/)
